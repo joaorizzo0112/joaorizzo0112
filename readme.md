@@ -20,6 +20,9 @@
   <a href="https://wa.me/5571992771715" target="_blank">
     <img src="https://img.shields.io/badge/-WhatsApp-%238A2BE2?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank" alt="WhatsApp">
   </a>
+  <a href="https://joaorizzo0112.github.io/Portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/-Portfólio-%238A2BE2?style=for-the-badge&logo=github&logoColor=white" target="_blank" alt="Portfólio">
+  </a>
 
   <br><br><br>
 
@@ -48,7 +51,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=150&section=footer" alt="Footer Banner" width="100%">
 
   <p align="center" style="font-family: monospace; font-size: 10px; color: #8b949e; margin-top: -15px;">
-    Last update: July/2026
+    Last update: December/2026
   </p>
 
 </div>
