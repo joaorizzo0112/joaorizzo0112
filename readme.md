@@ -6,33 +6,28 @@
 
   <h2>Olá! Sou o João👋</h2>
   <p style="font-size: 16px; max-width: 600px;">
-  Estudante de Ciência da Computação (4º semestre) com sólida base em Java, Python e Tecnologias Web. Apaixonado por aprendizado contínuo e desenvolvimento de soluções de software eficientes. Ansioso para iniciar minha carreira como Desenvolvedor Júnior/Estagiário, resolvendo desafios reais e evoluindo em um ambiente colaborativo.
+  Atualmente eu sou estudante do 5º semestre de Ciência da Computação na UNIFACS, em Salvador. Gosto de entender como as coisas funcionam por dentro e aprendo melhor escrevendo código, testando e corrigindo o que deu errado. Sigo programando e aprendendo Java, Python, JavaScript, C++, Rust e SQL.<br><br>
+  <b>Estou em busca de estágio em desenvolvimento e inteligência artificial</b>, em um time onde eu possa contribuir e aprender com quem tem mais experiência.
   </p>
 
   <br>
 
-  <a href="https://www.linkedin.com/in/joão-summers-6415b2263" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%238A2BE2?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" alt="LinkedIn">
-  </a>
-  <a href="mailto:joaosummers2016@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Gmail-%238A2BE2?style=for-the-badge&logo=gmail&logoColor=white" target="_blank" alt="Gmail">
-  </a>
-  <a href="https://wa.me/5571992771715" target="_blank">
-    <img src="https://img.shields.io/badge/-WhatsApp-%238A2BE2?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank" alt="WhatsApp">
-  </a>
-  <a href="https://joaorizzo0112.github.io/Portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/-Portfólio-%238A2BE2?style=for-the-badge&logo=github&logoColor=white" target="_blank" alt="Portfólio">
-  </a>
+  <a href="https://www.linkedin.com/in/joão-summers-6415b2263" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:joaosummers2016@gmail.com" target="_blank"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Gmail" title="Gmail" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://wa.me/5571992771715" target="_blank"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="32" height="32" alt="WhatsApp" title="WhatsApp" /></a>&nbsp;&nbsp;&nbsp;
 
   <br><br><br>
 
   <div align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" style="margin: 10px;" alt="Java" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" style="margin: 10px;" alt="Python" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" style="margin: 10px;" alt="HTML5" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" style="margin: 10px;" alt="CSS3" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" style="margin: 10px;" alt="JavaScript" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50" style="margin: 10px;" alt="Node.js" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java" title="Java" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" title="C++" />&nbsp;&nbsp;
+    <img src="https://cdn.simpleicons.org/rust/CE422B" width="40" height="40" alt="Rust" title="Rust" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" title="HTML5" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" title="CSS3" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" width="40" height="40" alt="SQL" title="SQL" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
   </div>
 
   <br><br>
