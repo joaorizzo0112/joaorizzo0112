@@ -2,7 +2,7 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=280&section=header&text=João%20Rizzo&fontSize=70&fontAlignY=35&desc=Computer%20Science%20Student%20|%20Software%20Development&descAlignY=65&descSize=25&fontColor=ffffff&animation=fadeIn" alt="Header Banner" width="100%">
 
-  <br><br>
+  <br>
 
   <h2>Olá! Sou o João👋</h2>
   <p style="font-size: 16px; max-width: 600px;">
@@ -12,11 +12,11 @@
 
   <br>
 
-  <a href="https://www.linkedin.com/in/joão-summers-6415b2263" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:joaosummers2016@gmail.com" target="_blank"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Gmail" title="Gmail" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://wa.me/5571992771715" target="_blank"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="32" height="32" alt="WhatsApp" title="WhatsApp" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/joão-summers-6415b2263" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:joaosummers2016@gmail.com" target="_blank"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" alt="Gmail" title="Gmail" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://wa.me/5571992771715" target="_blank"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="40" height="40" alt="WhatsApp" title="WhatsApp" /></a>&nbsp;&nbsp;&nbsp;
 
-  <br><br><br>
+  <br>
 
   <div align="center">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java" title="Java" />&nbsp;&nbsp;
@@ -30,7 +30,7 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
   </div>
 
-  <br><br>
+  <br>
 
   <p align="center">
     <a href="https://github.com/anuraghazra/github-readme-stats">
